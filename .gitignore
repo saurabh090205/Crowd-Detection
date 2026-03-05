@@ -1,0 +1,80 @@
+# Dependencies
+node_modules/
+backend/venv/
+backend/__pycache__/
+__pycache__/
+
+# Environment variables (contains sensitive data)
+.env
+
+# Large files (GitHub limit: 100MB)
+*.mp4
+*.avi
+*.mov
+*.mkv
+yolov8s.pt
+backend/yolov8s.pt
+models/*.pkl
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+crowd_data.csv
+backend/crowd_data.csv
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Build and distribution
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# Package manager
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
