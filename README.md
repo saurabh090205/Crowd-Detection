@@ -533,7 +533,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support
 
 - **Issues**: [GitHub Issues](https://github.com/saurabh090205/Crowd-Detection/issues)
-- **Email**: your-email@example.com
+- **Email**: saurabh.gangurde24@vit.edu
 - **Documentation**: [Wiki](https://github.com/saurabh090205/Crowd-Detection/wiki)
 
 ---
